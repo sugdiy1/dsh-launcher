@@ -1,0 +1,7 @@
+# dsh-launcher — 组合声明（遵循 DSH Desktop 插件规范「组合优先」）：
+# 只插入自身一行，不修改、不覆盖任何其他插件的行。
+# Host 半注册 launch_app 工具与 /dsh-launcher/* JSON 路由；
+# Client 半通过官方加法位 slot 注册侧边栏入口与弹层面板。
+- insert:
+    - id: dsh-launcher
+      name: dsh-launcher

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://dsh-community.example/schema/dsh-plugin.json/v0.1-draft",
+  "manifestVersion": "0.1.0",
+  "id": "com.example.dsh-launcher",
+  "name": "DSH App Launcher",
+  "version": "0.2.0",
+  "apiVersion": ">=0.1.0 <0.2.0",
+  "entrypoints": {
+    "host": "lib/host.js"
+  },
+  "capabilities": {
+    "required": {
+      "commands": ">=0.1.0 <0.2.0",
+      "storage.local": ">=0.1.0 <0.2.0"
+    },
+    "optional": {
+      "ui.panel.basic": ">=0.1.0 <0.2.0"
+    }
+  },
+  "subscriptions": [],
+  "contributes": {
+    "commands": [
+      {
+        "id": "com.example.dsh-launcher.launch",
+        "title": "Launch App"
+      }
+    ]
+  }
+}

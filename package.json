@@ -1,0 +1,29 @@
+{
+  "name": "dsh-launcher",
+  "version": "0.2.0",
+  "description": "App launcher for the dsh web GUI, rewritten to follow the DSH Desktop plugin spec (组合优先 / 声明清晰 / 兼容优先): sidebar entry via the official sidebar.footer.action slot, panel via shell.overlay, host via official services only (tools / webServer / subprocess / fs).",
+  "type": "module",
+  "main": "lib/host.js",
+  "exports": {
+    ".": "./lib/host.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "inject": [
+        "slots"
+      ],
+      "platform": "web"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "dsh-plugin.json"
+  ],
+  "license": "MIT"
+}
